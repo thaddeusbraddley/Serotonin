@@ -1,6 +1,6 @@
 // Serotonin service worker. Caches only the app shell (this build's files). Question packs and progress live in
 // IndexedDB and are never touched here. A new version waits until the person taps "Update" in the app.
-const VERSION = '1.9.0-6d48b315';
+const VERSION = '1.14.0-27d3d9c6';
 const CACHE = 'qh-shell-' + VERSION;
 const FILES = ["./","app.js","early.js","fonts-pdf/DejaVuSans-Bold.ttf","fonts-pdf/DejaVuSans-BoldOblique.ttf","fonts-pdf/DejaVuSans-Oblique.ttf","fonts-pdf/DejaVuSans.ttf","fonts-pdf/LICENSE-DejaVu.txt","fonts/LICENSE-Rajdhani.txt","fonts/inter-greek-wght-normal.woff2","fonts/inter-latin-ext-wght-normal.woff2","fonts/inter-latin-wght-normal.woff2","fonts/orbitron.woff2","fonts/rajdhani-devanagari-500-normal.woff2","fonts/rajdhani-devanagari-600-normal.woff2","fonts/rajdhani-devanagari-700-normal.woff2","fonts/rajdhani-latin-500-normal.woff2","fonts/rajdhani-latin-600-normal.woff2","fonts/rajdhani-latin-700-normal.woff2","fonts/source-serif-4-greek-wght-normal.woff2","fonts/source-serif-4-latin-ext-wght-normal.woff2","fonts/source-serif-4-latin-wght-normal.woff2","icons/favicon-48.png","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/icon.svg","index.html","manifest.webmanifest","pdf.js","styles.css"];
 
